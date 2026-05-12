@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Universidades</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+    <div class="container mt-4">
+        <h3 class="text-center mb-4">Explorador de Universidades</h3>
+
+        <div class="form-group">
+            <label>País</label>
+            <select id="pais" class="form-control">
+                <option value="">Selecciona</option>
+                <option value="Colombia">Colombia</option>
+                <option value="Argentina">Argentina</option>
+                <option value="Spain">España</option>
+            </select>
+        </div>
+
+        <button id="btnBuscar" class="btn btn-primary mb-3">Consultar universidades</button>
+
+        <div id="lista"></div>
+
+        <button id="btnPDF" class="btn btn-success mt-3"> Descargar PDF</button>
+
+        <hr>
+
+        <h4>Mis PDFs</h4>
+        <button id="btnCargarPDFs" class="btn btn-info mb-2">Ver mis descargas</button>
+
+        <div id="misPDFs"></div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="../js/universidad.js"></script>
+</body>
+</html>
