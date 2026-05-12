@@ -22,6 +22,6 @@ document.getElementById('registroForm').addEventListener('submit', async functio
     }
 
     alert("Te registrastes exitosamente")
-    window.location.href = "universidades.html";
+    window.location.href = "login.html";
 
 })
